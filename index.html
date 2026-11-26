@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload de fichier</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 500px; margin: 50px auto; padding: 0 20px; }
+        form { border: 1px solid #ccc; padding: 20px; border-radius: 6px; }
+        input[type="file"] { display: block; margin: 15px 0; }
+        button { padding: 8px 16px; cursor: pointer; }
+        small { color: #666; }
+    </style>
+</head>
+<body>
+    <h1>Envoyer un fichier</h1>
+
+    <!-- enctype obligatoire pour envoyer un fichier -->
+    <form action="upload.php" method="POST" enctype="multipart/form-data">
+        <label for="fichier">Choisir un document :</label>
+        <input type="file" name="fichier" id="fichier"
+               accept=".jpg,.jpeg,.png,.pdf,.txt" required>
+        <small>Formats acceptés : JPG, PNG, PDF, TXT — 2 Mo max</small>
+        <br><br>
+        <button type="submit">Envoyer</button>
+    </form>
+</body>
+</html>
